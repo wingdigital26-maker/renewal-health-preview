@@ -2301,4 +2301,14 @@
       <image:title>Wired but Tired: When Your Body Is Stuck in a Quiet Emergency</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://renewalhealth.life/blog/what-are-mitochondria.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://renewalhealth.life/assets/blog/what-are-mitochondria/hero.jpg</image:loc>
+      <image:title>What Are Mitochondria? The Tiny Power Plants in Your Cells</image:title>
+    </image:image>
+  </url>
 </urlset>
