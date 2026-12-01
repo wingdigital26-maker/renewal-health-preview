@@ -2341,4 +2341,14 @@
       <image:title>What Is the Window of Tolerance? Your Steady Zone</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://renewalhealth.life/blog/what-is-metabolic-flexibility.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://renewalhealth.life/assets/blog/what-is-metabolic-flexibility/hero.jpg</image:loc>
+      <image:title>What Is Metabolic Flexibility? Your Body&#x27;s Fuel Switch</image:title>
+    </image:image>
+  </url>
 </urlset>
