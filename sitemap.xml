@@ -2461,4 +2461,14 @@
       <image:title>What Is Estrogen? The Building Hormone, Explained</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://renewalhealth.life/blog/what-are-omega-3-fatty-acids.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-12-06</lastmod>
+    <image:image>
+      <image:loc>https://renewalhealth.life/assets/blog/what-are-omega-3-fatty-acids/hero.jpg</image:loc>
+      <image:title>What Are Omega-3 Fatty Acids? The Fats Your Cells Are Built With</image:title>
+    </image:image>
+  </url>
 </urlset>
