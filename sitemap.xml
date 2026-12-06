@@ -2471,4 +2471,14 @@
       <image:title>What Are Omega-3 Fatty Acids? The Fats Your Cells Are Built With</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://renewalhealth.life/blog/what-is-the-sympathetic-nervous-system.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-12-06</lastmod>
+    <image:image>
+      <image:loc>https://renewalhealth.life/assets/blog/what-is-the-sympathetic-nervous-system/hero.jpg</image:loc>
+      <image:title>What Is the Sympathetic Nervous System? Your Body&#x27;s Alarm</image:title>
+    </image:image>
+  </url>
 </urlset>
