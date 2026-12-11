@@ -2521,4 +2521,14 @@
       <image:title>Wired but Tired: When Your Body Is Stuck in a Quiet Emergency</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://renewalhealth.life/blog/what-is-leptin.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://renewalhealth.life/assets/blog/what-is-leptin/hero.jpg</image:loc>
+      <image:title>What Is Leptin? The Fullness Hormone, Gently Explained</image:title>
+    </image:image>
+  </url>
 </urlset>
