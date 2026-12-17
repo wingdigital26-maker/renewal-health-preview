@@ -2581,4 +2581,14 @@
       <image:title>Wired but Tired: When Your Body Is Stuck in a Quiet Emergency</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://renewalhealth.life/blog/what-are-endorphins.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://renewalhealth.life/assets/blog/what-are-endorphins/hero.jpg</image:loc>
+      <image:title>What Are Endorphins? Your Body&#x27;s Own Comfort Messengers</image:title>
+    </image:image>
+  </url>
 </urlset>
