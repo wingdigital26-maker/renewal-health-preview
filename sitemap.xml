@@ -2661,4 +2661,14 @@
       <image:title>Wired but Tired: When Your Body Is Stuck in a Quiet Emergency</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://renewalhealth.life/blog/why-do-new-years-resolutions-fail.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://renewalhealth.life/assets/blog/why-do-new-years-resolutions-fail/hero.jpg</image:loc>
+      <image:title>Why Do New Year&#x27;s Resolutions Fail? A Gentler Way</image:title>
+    </image:image>
+  </url>
 </urlset>
